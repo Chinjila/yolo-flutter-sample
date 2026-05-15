@@ -37,7 +37,7 @@ class YOLOResolvedModel {
 
 class YOLOModelResolver {
   static const String _latestReleaseBaseUrl =
-      'https://github.com/ultralytics/yolo-flutter-app/releases/latest/download';
+      'https://github.com/ultralytics/yolo-flutter-app/releases/download/v0.2.0/';
   static bool get _isIosLikePlatform => Platform.isIOS || Platform.isMacOS;
 
   static const List<_OfficialModelArtifact> _officialModels = [

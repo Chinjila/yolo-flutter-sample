@@ -10,7 +10,7 @@ class MyApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) =>
-      const MaterialApp(title: 'YOLO Example', home: YOLOScreen());
+      const MaterialApp(title: 'Cyclop', home: YOLOScreen());
 }
 
 class YOLOScreen extends StatelessWidget {
@@ -18,7 +18,7 @@ class YOLOScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => Scaffold(
-    appBar: AppBar(title: const Text('YOLO Detection')),
+    appBar: AppBar(title: const Text('Cyclop')),
     body: YOLOView(
       modelPath: 'yolo26n',
       onResult: (results) {
